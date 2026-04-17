@@ -1,0 +1,157 @@
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 1rem;
+  min-height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background: linear-gradient(180deg, var(--surface-strong), rgba(255, 255, 255, 0.72));
+  box-shadow: var(--shadow-md);
+}
+
+.coverLink {
+  display: block;
+}
+
+.coverWrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 5 / 7.1;
+  border-radius: 1.15rem;
+  background: #dce7ec;
+}
+
+.cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.coverShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(15, 23, 42, 0.16));
+  pointer-events: none;
+}
+
+.content {
+  display: grid;
+  gap: 1rem;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+
+.heading h3 {
+  font-size: 1.25rem;
+  line-height: 1.12;
+}
+
+.author {
+  margin-bottom: 0.28rem;
+  color: var(--accent);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.deleteButton {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  aspect-ratio: 1;
+  border: 1px solid rgba(194, 65, 12, 0.14);
+  border-radius: 999px;
+  color: var(--danger);
+  background: rgba(194, 65, 12, 0.08);
+}
+
+.description {
+  color: var(--text-soft);
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.65rem;
+  color: var(--text-soft);
+  font-size: 0.88rem;
+}
+
+.meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.progressRow {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.progressLabel {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}
+
+.progressLabel strong {
+  color: var(--text);
+}
+
+.progressTrack {
+  overflow: hidden;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: rgba(15, 118, 110, 0.12);
+}
+
+.progressValue {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #0f766e, #14b8a6);
+}
+
+.progressHint {
+  color: var(--text-soft);
+  font-size: 0.84rem;
+}
+
+.actions {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.readButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.9rem;
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  color: white;
+  background: linear-gradient(135deg, #0f766e, #155e75);
+}
+
+.fileName {
+  color: var(--text-soft);
+  font-size: 0.82rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
